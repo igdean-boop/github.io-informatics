@@ -1,0 +1,19 @@
+body {
+  background-color: lightgreen;
+  font-family:monospace;
+}
+h1 {
+  color: teal; font-size: 40px;
+}
+h2 {
+  color:olivedrab;
+}
+p {
+  color:darkred;
+}
+.alert-box {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+  border: 2px solid orange;
+}
